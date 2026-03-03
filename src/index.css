@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Chinese Rocks';
+  src: url('./fonts/chinese rocks rg.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@layer base {
+  html {
+    font-family: 'Chinese Rocks', system-ui, sans-serif;
+  }
+}
+
+body {
+  font-family: 'Chinese Rocks', system-ui, sans-serif;
+}
